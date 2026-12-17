@@ -75,6 +75,6 @@ Dark mode and sort order are saved with `shared_preferences`.
 
 ## Reflection
 
-**Hardest part:** (write in your own words)
+**Hardest part:** Setting up the development environment. I did not have Flutter installed locally, so I ran the project in GitHub Codespaces. I had to start the REST server and the Flutter web app together, and make the server port public so the app could reach it. Keeping the plant list, detail and form screens consistent after each create, update or delete was also challenging. I solved it with one shared `PlantStore` (ChangeNotifier) that updates its list only after the server confirms the operation.
 
 **What I would improve:** watering reminders, plant photos and offline caching.
